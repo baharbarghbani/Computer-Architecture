@@ -1,0 +1,21 @@
+create_project vp "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/sandbox//vp"
+set_property part xc7a35tftg256-1 [current_project]
+set_property target_language VHDL [current_project]
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/toplevel/logisimTopLevelShell.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/plexers/Decoder_16.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/plexers/Multiplexer_bus_4.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/gates/OR_GATE_4_INPUTS.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/gates/OR_GATE_5_INPUTS.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/gates/OR_GATE.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/gates/OR_GATE_6_INPUTS.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/gates/AND_GATE.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/gates/AND_GATE_6_INPUTS.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/gates/OR_GATE_3_INPUTS.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/memory/REGISTER_FLIP_FLOP.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/circuit/multi_cu.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/circuit/control_unit_4.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/circuit/control_unit_5.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/circuit/control_unit_3.v"
+add_files "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/verilog/circuit/control_unit_2.v"
+add_files -fileset constrs_1 "/home/s2speed/logisim_evolution_workspace/schematic/multi_cu/xdc/vivadoConstraints.xdc"
+exit
